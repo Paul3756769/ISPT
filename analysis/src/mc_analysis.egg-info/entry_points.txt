@@ -1,0 +1,2 @@
+[console_scripts]
+mc-analyze = mc_analysis.cli:main

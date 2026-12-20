@@ -23,6 +23,10 @@ build/
 # Simulation outputs & logs
 data/
 runs/
+reports/
+experiments/*/configs/
+experiments/*/data/
+experiments/*/results/
 *.dat
 *.log
 

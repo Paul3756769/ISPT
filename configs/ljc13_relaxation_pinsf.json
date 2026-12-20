@@ -1,0 +1,54 @@
+{
+  "model": "ljc",
+  "algorithm": "pins",
+  "experiment": "relaxation",
+  "data_format": {
+    "delimiter": ";",
+    "comment": "#"
+  },
+  "compile_params": {
+    "dim": 3,
+    "n_replicas": 4,
+    "block_size": 3,
+    "moves_per_update": 13,
+    "c_size": 13
+  },
+  "parameters": {
+    "dim": 3,
+    "n_replicas": 4,
+    "moves_per_update": 13,
+    "c_size": 13,
+    "box_size": 2.5,
+    "step_sizes": [
+      0.04,
+      0.057035,
+      0.07688,
+      0.1
+    ],
+    "betas_1": [
+      12.5,
+      9.210078746601,
+      6.786044041487,
+      5.0
+    ],
+    "betas_2": [
+      3.13,
+      3.037280505966,
+      2.947307626812,
+      2.86
+    ],
+    "step_sizes_2": [
+      0.04,
+      0.0597,
+      0.079699,
+      0.1
+    ],
+    "n_cycles": 200,
+    "n_measurements_1": 500,
+    "n_measurements_2": 500,
+    "updates_per_measurement_1": 10,
+    "updates_per_measurement_2": 10,
+    "updates_equilibration": 0,
+    "seed": 42
+  }
+}

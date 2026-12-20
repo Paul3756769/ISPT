@@ -1,0 +1,39 @@
+{
+  "model": "ljc",
+  "algorithm": "pt",
+  "experiment": "equilibrium",
+  "data_format": {
+    "delimiter": ";",
+    "comment": "#"
+  },
+  "compile_params": {
+    "dim": 3,
+    "n_replicas": 4,
+    "block_size": 4,
+    "moves_per_update": 1,
+    "c_size": 4
+  },
+  "parameters": {
+    "dim": 3,
+    "n_replicas": 4,
+    "moves_per_update": 1,
+    "c_size": 4,
+    "box_size": 2.5,
+    "step_sizes": [
+      0.03,
+      0.041826,
+      0.0551,
+      0.07
+    ],
+    "swap_rate": 0.1,
+    "betas": [
+      20.0,
+      15.874010519682,
+      12.599210498949,
+      10.0
+    ],
+    "n_measurements": 80000,
+    "updates_per_measurement": 4,
+    "seed": 42
+  }
+}

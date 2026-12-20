@@ -1,0 +1,42 @@
+{
+  "model": "potts",
+  "algorithm": "pins_dual",
+  "experiment": "equilibrium",
+  "data_format": {
+    "delimiter": ";",
+    "comment": "#"
+  },
+  "compile_params": {
+    "dim": 2,
+    "n_replicas": 12,
+    "block_size": 4,
+    "moves_per_update": 256,
+    "L": 16,
+    "Q": 10
+  },
+  "parameters": {
+    "dim": 2,
+    "n_replicas": 12,
+    "moves_per_update": 256,
+    "L": 16,
+    "Q": 10,
+    "J": 1.0,
+    "betas": [
+      1.75,
+      1.695454545455,
+      1.640909090909,
+      1.586363636364,
+      1.531818181818,
+      1.477272727273,
+      1.422727272727,
+      1.368181818182,
+      1.313636363636,
+      1.259090909091,
+      1.204545454545,
+      1.15
+    ],
+    "n_measurements": 2000,
+    "updates_per_measurement": 5,
+    "seed": 42
+  }
+}
