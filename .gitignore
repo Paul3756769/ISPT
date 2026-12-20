@@ -1,0 +1,32 @@
+# Reference archive & local planning docs
+old/
+documents/
+
+# Python virtual environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# C++ build & compiled artifacts
+build/
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.exe
+
+# Simulation outputs & logs
+data/
+runs/
+*.dat
+*.log
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
