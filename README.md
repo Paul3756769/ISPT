@@ -1,6 +1,6 @@
 # Infinite-Swapping Parallel Tempering
 
-Replica-exchange Monte Carlo engine from my BSc physics thesis at Leipzig University (*Infinite-Swapping Parallel Tempering on Lennard-Jones Clusters*, 2025).
+Replica-exchange Monte Carlo Simulation harness built for my BSc physics thesis at Leipzig University (*Infinite-Swapping Parallel Tempering on Lennard-Jones Clusters*, 2025), and experiment logs conducted with it.
 
 ## Quickstart
 
